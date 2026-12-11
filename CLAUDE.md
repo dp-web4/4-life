@@ -134,23 +134,3 @@ prune pass; they no longer render on any page.
 The visitor is confused **on purpose**. Their confusion reveals our blind spots. Every friction point they report is a real UX problem that real humans will experience.
 
 Don't rationalize their confusion. Fix it.
-
-<!-- gitnexus:start -->
-<!-- gitnexus:keep -->
-# GitNexus — Code Knowledge Graph
-
-Indexed as **4-life** (9016 symbols, 15341 relationships, 300 execution flows). MCP tools available via `mcp__gitnexus__*`.
-
-**Do not reindex.** The supervisor handles GitNexus indexing. If the index is stale, note it in SESSION_FOCUS.
-
-| Tool | Use for |
-|------|---------|
-| `query` | Find execution flows by concept |
-| `context` | 360-degree view of a symbol (callers, callees, processes) |
-| `impact` | Blast radius before editing (upstream/downstream) |
-| `detect_changes` | Map git diff to affected symbols and flows |
-| `rename` | Graph-aware multi-file rename (dry_run first) |
-| `cypher` | Raw Cypher queries against the graph |
-
-Resources: `gitnexus://repo/4-life/context`, `clusters`, `processes`, `process/{name}`
-<!-- gitnexus:end -->
