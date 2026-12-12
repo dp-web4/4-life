@@ -356,12 +356,12 @@ cargo add web4-core web4-trust-core`}</code></pre>
           identity, with the vault, trust history, and permissions that ride with it. It
           is in Phase 2 (connected presence): the core (vault, policy engine, witness
           chain, delegation, and plugin SDK) and the cross-platform app are built and
-          working, and hub integration works end to end. Version 0.0.3.
+          working, and hub integration works end to end. Version 0.4.0.
         </p>
         <ul className="grid sm:grid-cols-2 gap-3 text-sm text-gray-300 mb-4">
           <li className="rounded-lg border border-white/10 bg-white/5 p-3">
-            <strong className="text-emerald-300">MCP server</strong> with 8 tools, so
-            agents can wire actions into the chain.
+            <strong className="text-emerald-300">MCP server</strong>, so agents can wire
+            actions into the chain.
           </li>
           <li className="rounded-lg border border-white/10 bg-white/5 p-3">
             <strong className="text-emerald-300">Plugin SDK</strong> in Rust, TypeScript,
