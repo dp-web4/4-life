@@ -121,7 +121,7 @@ export default function HestiaPage() {
               filed. Same narrowing applied at the "Solo is not the mechanism switched off" block.
               Do not restore "every action" on any of the three. */}
           <Feature title="For AI agents">
-            A Claude Code plugin plus an MCP server (8 tools), so the actions an
+            A Claude Code plugin plus an MCP server, so the actions an
             agent takes under your policy gate are wired into its own witnessed
             record.
           </Feature>
@@ -296,7 +296,7 @@ export default function HestiaPage() {
           </li>
         </ol>
         <p className="text-sm text-gray-500 leading-relaxed mt-5 border-l-2 border-emerald-800/60 pl-4">
-          All of this is shipped code at version 0.0.3 (Phase 2), and all of it but the
+          All of this is shipped code at version 0.4.0 (Phase 2), and all of it but the
           constellation step in 6 is in day-to-day use.
         </p>
         <p className="text-gray-300 leading-relaxed mt-4 border-l-2 border-amber-600/60 pl-4">
@@ -492,11 +492,15 @@ export default function HestiaPage() {
             CLI binaries at the v0.0.3 release this page already cites; the DESKTOP app is the one thing
             with no package, which is why the front-door framing needed the "today you build it" clause),
             and by resolving <url> rather than leaving it blank. Do not "simplify" this back to a bare
-            command block: the blank placeholder at the end of the funnel is what cost the site a reader. */}
+            command block: the blank placeholder at the end of the funnel is what cost the site a reader.
+            Dec-12: hestia v0.4.0 (2026-12-12) replaces v0.0.3 here. It also packages the desktop app,
+            so the "one honest gap" below became the unsigned-build caveat. Source: the v0.4.0 release
+            notes (gh release view v0.4.0 -R dp-web4/hestia). */}
         <p className="text-base text-gray-400 leading-relaxed mb-4">
-          Start by getting the binary. Version 0.0.3 ships prebuilt{" "}
-          <code className="text-emerald-300">hestia</code> CLI binaries for macOS, Linux and
-          Windows, so on a mainstream platform this is a download and an unpack, not a build:
+          Start by getting the binary. Version 0.4.0 ships prebuilt{" "}
+          <code className="text-emerald-300">hestia</code> binaries for Linux (x86_64 and arm64),
+          macOS (Apple Silicon and Intel) and Windows, so on a mainstream platform this is a
+          download and an unpack, not a build:
         </p>
         <div className="rounded-lg border border-white/10 bg-black/40 p-4 font-mono text-sm text-gray-300 leading-relaxed overflow-x-auto mb-3">
           <div>
@@ -504,12 +508,12 @@ export default function HestiaPage() {
           </div>
           <div>
             <a
-              href="https://github.com/dp-web4/hestia/releases/tag/v0.0.3"
+              href="https://github.com/dp-web4/hestia/releases/tag/v0.4.0"
               target="_blank"
               rel="noopener noreferrer"
               className="text-emerald-300 underline hover:text-emerald-200"
             >
-              github.com/dp-web4/hestia/releases/tag/v0.0.3
+              github.com/dp-web4/hestia/releases/tag/v0.4.0
             </a>{" "}
             <span className="text-gray-500">→ ~/.local/bin/hestia</span>
           </div>
@@ -519,11 +523,14 @@ export default function HestiaPage() {
           <code className="text-emerald-300">cargo build --release</code> in{" "}
           <code className="text-emerald-300">core/</code> produces the same binary at{" "}
           <code className="text-emerald-300">core/target/release/hestia</code>.{" "}
-          <strong className="text-gray-300">One honest gap:</strong> the cross-platform{" "}
-          <em>desktop app</em> is the front door hestia is aiming at, and it is the one piece
-          with no package to download yet. It builds from source; the packaged artifacts today
-          are these CLI binaries plus an Android APK. That is why the walkthrough below is a
-          terminal session rather than a screenshot tour.
+          The same release page carries the <em>desktop app</em> (a window onto the
+          daemon&apos;s own dashboard) for those platforms, and an Android APK.{" "}
+          <strong className="text-gray-300">One honest caveat:</strong> the desktop builds are
+          not OS code-signed yet, so macOS blocks the first launch until you allow it and
+          Windows SmartScreen warns. The hestia README&apos;s &ldquo;Installing the desktop
+          app&rdquo; section covers each platform. The app is new and the CLI is what gets used
+          every day, which is why the walkthrough below is a terminal session rather than a
+          screenshot tour.
         </p>
         <p className="text-base text-gray-400 leading-relaxed mb-4">
           A first run looks like this:
@@ -650,7 +657,7 @@ export default function HestiaPage() {
       {/* Honest status */}
       <section id="honest-status" className="max-w-4xl mx-auto mt-12 scroll-mt-20">
         <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 p-4">
-          <h2 className="text-lg font-bold text-amber-300 mb-2">Honest status: Phase 2, version 0.0.3</h2>
+          <h2 className="text-lg font-bold text-amber-300 mb-2">Honest status: Phase 2, version 0.4.0</h2>
           {/* Jul-29 visitor Unanswered Question 8: "Hestia runs but there is no public network open
               to outside members yet. If trust comes from being witnessed by others, what does the one
               running piece actually demonstrate?" They concluded "the runnable thing is the one part
@@ -684,8 +691,8 @@ export default function HestiaPage() {
             a real second device.
           </p>
           <p className="text-sm text-gray-300 leading-relaxed mb-3">
-            What ships today at <strong>version 0.0.3</strong>: an MCP server (8
-            tools), a plugin SDK (Rust, TypeScript, Python), a Claude Code plugin, a
+            What ships today at <strong>version 0.4.0</strong>: an MCP server, a plugin
+            SDK (Rust, TypeScript, Python), a Claude Code plugin, a
             CLI, a TUI, and a Tauri app, plus OID4VCI credential issuance.
           </p>
           {/* Added Jul-28 alongside the install path above. This page now converts readers into people
